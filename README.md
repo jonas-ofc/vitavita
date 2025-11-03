@@ -1,3 +1,23 @@
+# 🌟 VitaVita - Your Personal Growth Companion
+
+VitaVita is a gamified personal management system that transforms your goals into an engaging avatar-based experience. Level up your avatar by completing personal goals, manage documents, and track your progress in a fun, motivating environment.
+
+## ✨ Features
+
+- 🎮 **Gamified Goal Tracking**: Complete goals to earn XP and level up your avatar
+- 👤 **Customizable Avatar System**: Personalize your digital companion
+- 📊 **Progress Analytics**: Track your personal growth journey  
+- 📁 **Document Management**: Organize your important files
+- 🎯 **Smart Goal Categories**: Health, Career, Learning, and Personal growth
+
+## 🚀 Tech Stack
+
+- **Frontend**: Next.js 16 + TypeScript + Tailwind CSS v4
+- **Backend**: Next.js API Routes + Prisma ORM
+- **Database**: PostgreSQL
+- **Authentication**: NextAuth.js
+- **Deployment**: Docker + Linode
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

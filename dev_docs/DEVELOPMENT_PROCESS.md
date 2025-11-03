@@ -1,4 +1,4 @@
-# Personal Avatar Hub - Development Process & Guidelines
+# VitaVita - Development Process & Guidelines
 
 ## 👥 **Development Collaboration Process**
 

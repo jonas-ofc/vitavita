@@ -1,4 +1,4 @@
-# 🎯 **MoSCoW Analysis - Personal Avatar Hub**
+# 🎯 **MoSCoW Analysis - VitaVita**
 
 *Prioritization framework for feature development and MVP planning*
 
